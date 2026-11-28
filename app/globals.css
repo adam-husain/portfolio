@@ -152,9 +152,10 @@ body {
   font-weight: 700;
   font-size: clamp(2.5rem, 2rem + 2.5vw, 4rem);
   line-height: 1;
-  letter-spacing: -0.03em;
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(246, 170, 28, 0.65);
+  letter-spacing: -0.01em;
+  /* Opaque fill only feeds the outline filter in app/page.tsx, which sets the visible colour */
+  color: var(--color-primary);
+  filter: url(#year-outline);
 }
 
 /* Noscript Fallback */

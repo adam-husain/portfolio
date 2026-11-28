@@ -29,6 +29,18 @@ export default function Home() {
 
       <FooterSection />
       <NoscriptContent />
+
+      {/* Outline for .year-marker: grows the filled digits by 1px and cuts the
+          fill out, leaving only the outer edge. Unlike text-stroke, it never
+          traces the overlapping contours inside the variable font's glyphs. */}
+      <svg aria-hidden="true" width="0" height="0" className="absolute">
+        <filter id="year-outline" x="-5%" y="-10%" width="110%" height="120%">
+          <feMorphology in="SourceAlpha" operator="dilate" radius="1" result="grown" />
+          <feComposite in="grown" in2="SourceAlpha" operator="out" result="ring" />
+          <feFlood floodColor="#f6aa1c" floodOpacity="0.65" />
+          <feComposite in2="ring" operator="in" />
+        </filter>
+      </svg>
     </>
   );
 }

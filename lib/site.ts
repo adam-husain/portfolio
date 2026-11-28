@@ -79,7 +79,7 @@ export const siteConfig = {
       period: "2025 - Present",
       location: "Malaysia (Remote)",
       summary:
-        "Web and mobile development for client products. Solo frontend developer on SmartSenior (Next.js) and solo developer on its Expo mobile app.",
+        "Web and mobile development for client products. Lead developer on Edurus, solo frontend developer on SmartSenior (Next.js), and solo developer on its Expo mobile app.",
     },
     {
       role: "Senior Software Engineer",
@@ -134,6 +134,15 @@ export const siteConfig = {
   },
 
   careerProjects: [
+    {
+      slug: "edurus",
+      name: "Edurus",
+      year: "2026",
+      role: "Lead Developer",
+      description:
+        "Designed and led the development of an ERP to manage business logic and multi-regional factories. It replaces a legacy system for a Swedish gravestone company, covering orders, production across four countries, logistics, and invoicing, with a mobile app for the crews who install the stones.",
+      technologies: ["React", "Vite", "Bun", "Elysia", "PostgreSQL", "Drizzle", "Kubernetes"],
+    },
     {
       slug: "smartsenior",
       name: "SmartSenior",
